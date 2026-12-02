@@ -1,6 +1,6 @@
 # TachoSync Go
 
-A typed Go client for the TachoSync API, based on OpenAPI specification `2026.10.15`.
+A typed Go client for the TachoSync API, based on OpenAPI specification `2026.12.2+9a141ad1`.
 
 The library automatically handles:
 

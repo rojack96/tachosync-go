@@ -52,8 +52,9 @@ const (
 )
 
 type CompanyHeader struct {
-	ID   string  `json:"id"`
-	Name *string `json:"name"`
+	ID     string  `json:"id"`
+	Name   *string `json:"name"`
+	IsRoot *bool   `json:"isRoot"`
 }
 
 type CompanyResponse struct {
