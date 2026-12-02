@@ -1,6 +1,6 @@
 package tachosync
 
-// API endpoint paths from TachoSync OpenAPI 2026.10.15.
+// API endpoint paths from TachoSync OpenAPI 2026.12.2+9a141ad1.
 const (
 	CompaniesEndpoint                 = "/v1/Companies"
 	CompanyByIDEndpoint               = "/v1/Companies/{id}"
